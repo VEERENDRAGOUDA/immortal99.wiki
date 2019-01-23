@@ -1,2 +1,3 @@
-Welcome to the immortal99 wiki!
+![](https://www.bing.com/images/search?view=detailV2&ccid=V2a5fdpv&id=206627F11A7249F69635EA880A13215C28D98A7B&thid=OIP.V2a5fdpvozqF8ZK7cgp6WAAAAA&mediaurl=https%3a%2f%2fpubg.gamepedia.com%2fmedia%2fpubg.gamepedia.com%2ff%2ffb%2fIcon_weapon_M249.png&exph=240&expw=240&q=amw+sniper&simid=608010313619672494&selectedIndex=115)Welcome to the immortal99 wiki!
 ![wp7](https://user-images.githubusercontent.com/46953452/51596929-0e3ffd80-1f20-11e9-93cd-d84d788f4813.jpg)
+![](https://www.bing.com/images/search?view=detailV2&ccid=V2a5fdpv&id=206627F11A7249F69635EA880A13215C28D98A7B&thid=OIP.V2a5fdpvozqF8ZK7cgp6WAAAAA&mediaurl=https%3a%2f%2fpubg.gamepedia.com%2fmedia%2fpubg.gamepedia.com%2ff%2ffb%2fIcon_weapon_M249.png&exph=240&expw=240&q=amw+sniper&simid=608010313619672494&selectedIndex=115)
